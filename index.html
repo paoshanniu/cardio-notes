@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>血压 · 血脂 ｜ 两份个人研究笔记</title>
+<style>
+:root{--ink:#16211d;--muted:#7c8a83;--line:#e2ddd0;--paper:#faf8f2;--card:#fffdf8;--green:#0e6b52;--green-l:#e6f2ec}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:-apple-system,"Segoe UI","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 90px}
+header{padding:76px 0 46px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:11.5px;letter-spacing:.22em;color:var(--green);background:var(--green-l);padding:5px 13px;margin-bottom:22px}
+h1{font-family:"Noto Serif SC",Georgia,serif;font-size:clamp(26px,4.4vw,40px);line-height:1.3;font-weight:600;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--green);border-bottom:3px solid var(--green-l);padding-bottom:2px}
+.sub{margin-top:20px;color:var(--muted);font-size:15px;max-width:640px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:46px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);padding:30px 28px;transition:.25s;position:relative}
+a.card:hover{border-color:var(--green);transform:translateY(-3px);box-shadow:0 10px 30px -18px rgba(14,107,82,.45)}
+.card .no{font-family:"Noto Serif SC",Georgia,serif;font-size:12px;letter-spacing:.18em;color:var(--green);margin-bottom:14px}
+.card h2{font-family:"Noto Serif SC",Georgia,serif;font-size:20px;line-height:1.45;font-weight:600;margin-bottom:12px}
+.card p{font-size:13.5px;color:var(--muted);line-height:1.8}
+.card .go{margin-top:18px;font-size:12.5px;color:var(--green);letter-spacing:.05em}
+.card .go::after{content:" →";transition:.2s}
+a.card:hover .go::after{margin-left:4px}
+footer{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-size:12.5px;color:#a8a394;line-height:1.9}
+@media(max-width:700px){.cards{grid-template-columns:1fr}header{padding:52px 0 34px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="tag">个人研究笔记 · 非医疗建议</span>
+  <h1>血压和血脂这两件事，<br>争论的从来不是<em>药</em>，是<em>怎么算账</em></h1>
+  <p class="sub">两份材料。一份是把 60 张雪球评论区截图拆开，看大家在争什么、哪些数字是真的、哪些论据站不住；一份是我自己的他汀用药跟踪底稿，包含体检基线、剂量算术与复查安排。</p>
+</header>
+
+<div class="cards">
+  <a class="card" href="discussion.html">
+    <div class="no">01 / 舆情拆解</div>
+    <h2>一场关于降压药的争吵，其实在争三种人生算法</h2>
+    <p>三种决策模型 · 议题地形图（六个层级）· 逐个核定被引用的数字 · 七大阵营图谱 · 六个思维陷阱 · 制度层为什么比「愚昧」解释力更强 · 投资纪律的同构</p>
+    <div class="go">打开</div>
+  </a>
+  <a class="card" href="statin.html">
+    <div class="no">02 / 个人跟踪底稿</div>
+    <h2>他汀用药跟踪底稿</h2>
+    <p>我的体检基线与风险分层 · 六个必须回答的问题 · 剂量算术（五条路径）· 副作用与监测 · 十项跟踪指标 · 复诊前该问医生的五个问题</p>
+    <div class="go">打开</div>
+  </a>
+</div>
+
+<footer>
+  <p>内容为公开指南、研究文献与个人体检数据的整理，用于个人研究与朋友间交流，<b>不构成诊疗建议</b>。具体用药请遵医嘱。</p>
+  <p style="margin-top:10px;letter-spacing:.16em;color:#c4bfb0">MR.牛 · 2026.12.06</p>
+</footer>
+</div>
+</body>
+</html>
